@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(214, 17%, 92%);
+}
+
+main {
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+section {
+  margin-left: 30px;
+  margin-right: 30px;
+  margin-bottom: 30px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  padding-left: 30px;
+  padding-right: 30px;
+  border-radius: 10px;
+}
+
+.danielSection {
+  background-color: hsl(263, 55%, 52%);
+  color: hsl(0, 0%, 100%);
+}
+
+.jonathanSection {
+  background-color: hsl(217, 19%, 35%);
+  color: hsl(0, 0%, 100%);
+}
+
+.jeanetteSection,
+.kiraSection {
+  background-color: hsl(0, 0%, 100%);
+  color: hsl(224, 10%, 45%);
+}
+
+.patrickSection {
+  background-color: hsl(219, 29%, 14%);
+  color: hsl(0, 0%, 100%);
+}
